@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .parent>img {
+            width: 360px;
+            border: 2px solid grey;
+            margin-top: 52px;
+        }
+
+        .card {
+            width: 600px;
+            height: 320px;
+            border: none;
+            text-align: center;
+            border: 2px solid grey;
+        }
+
+        .card>h1 {
+            margin-top: 64px;
+            border: 2px solid grey;
+            padding: 22px;
+            text-align: start;
+        }
+
+        .card>button {
+            margin-left: 44px;
+           padding: 14px;
+            width: 200px;
+            color: white;
+        }
+
+        #buynow {
+            background-color: rgb(67, 195, 221);
+        }
+
+        #cart {
+            background-color: #f57224;
+        }
+
+        #buynow:hover {
+            background-color: rgb(51, 157, 178);
+            transition: 1s ease-in-out;
+            cursor: pointer;
+        }
+
+        #cart:hover {
+            background-color: #d86c2d;
+            transition: 1s ease-in-out;
+            cursor: pointer;
+        }
+
+        .product-detail {
+            text-align: center;
+            min-height: 100vh;
+            width: 90vw;
+            border: 2px solid grey;
+        }
+        .product-detail{
+            padding: 32px;
+        }
+        @media only screen and (max-width:980px){
+            .card>button {
+            margin-top: 2px;
+            margin-left: 14px;
+            padding: 10px;
+            width: 100px;
+            color: white;
+        }
+        .parent > img{
+            width: 250px;
+            margin-top: 12px;
+        }
+        .card { 
+            height: 260px;
+            width: 300px;
+            border: none;
+            text-align: center;
+            border: 2px solid grey;
+            
+        }
+        .card > h1{
+            font-size: 16px;
+        }
+        .card > h2{
+            font-size: 12px;
+        }
+        .card > h1{
+            margin: 0px;
+        }
+        }
+        @media only screen and (max-width:488px){
+        .card > button {
+        margin-left: 14px;
+        padding: 3px;
+        }
+        .parent > img{
+            width: 200px;
+            margin-top: 12px;
+        }
+        .card{
+            height: 200px;
+        }
+        .card > h1{
+            margin: 0px;
+        }
+    }
+    </style>
+</head>
+
+<body>
+
+    <head>
+
+        <nav>
+            <ul>
+                <li><a href="#">Save more on app</a></li>
+                <li><a href="#">Sell on daraz</a></li>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign Up</a></li>
+                <li><a href="#">Change Language</a></li>
+            </ul>
+
+            <div class="abovebar">
+                <img id="logo" src="/images/download.png" alt="">
+                <input type="text" placeholder="Search in Daraz">
+                <img class="searchsvg" src="/svgs/search.svg" alt="">
+                <img class="cartsvg" src="/svgs/cart.svg" alt="">
+            </div>
+        </nav>
+
+        <div class="parent">
+            <img src="/images/1.avif" alt="">
+            <div class="card">
+                <h2>AirPods Pro 6 Hi-Fi Wireless Airbuds 5.0 Bluetooth Earphone Slim small size with Charging Case White
+                </h2>
+
+                <h1>Rs 699</h1>
+                <button id="buynow">Buy Now</button>
+                <button id="cart">Add to cart</button>
+            </div>
+        </div>
+
+    </head>
+
+
+    <div class="container">
+        <div class="product-detail">
+            <h3>Product details of AirPods Pro 6 Hi-Fi Wireless Airbuds 5.0 Bluetooth Earphone Slim small size with
+                Charging Case White</h3>
+            <p>
+                <div>New in-ear design, comfortable to wear.New upgrade sensor touch and popover pairing, simple and easy to
+                use.
+                </div>
+                <div>
+                HiFi stereo sound for enjoying music and calls.
+                Smart touch to control Music and Calls.
+                Activate Siri or other voice assistant.
+                Bluetooth 5.0 dual core, enhance transmission connection stability.
+                Left and right earphones have independent chip, both of them can be used as a single earphone.
+                Perfectly work for iOS and Android.
+                Support daily waterproof and sweatproof (Does not support flushing and soaking)
+                </div>
+               <div> Pro6 Bluetooth Wireless Earphone Headphone for Android iPhone Smart Phone </div>
+
+              <div>  Wide Compatibility: </div>
+
+              <div>  ⭐For Android </div>
+
+              <div>  ⭐For iPhone   </div>
+
+              <div>  ⭐For computer/laptop </div>
+
+              <div>  ⭐For devices which supports bluetooth function </div>
+
+
+              <div>  Product】: Pro6 </div>
+
+
+              <div>  ⭐【Specification】: Wireless Bluetooth Earphone </div>
+
+              <div>  ⭐【Wear】: Use in-ear </div>
+
+              <div>  ⭐【Working time】: 3~4hours </div>
+
+              <div>  ⭐【Applicable models】: Bluetooth device / cellphone </div>
+
+
+             <div>   Feature </div>
+
+              <div>  ▷▶ Automatic pairing. </div> 
+
+              <div>  ▷▶ High sound quality, super high enjoyment <div>
+
+               <div> ▷▶If you buy the model without the box, the box will not be given away, but the charging cable and
+                manual will still be given away </div>
+
+
+               <div> [Product List]: </div>
+
+              <div>  2* Bluetooth Earphone(left and right) </div>
+
+              <div>  1* Charger box </div>
+
+               <div> 1* Lightning charger cable </div>
+
+                <div>1* Instruction manual </div>
+                </p>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

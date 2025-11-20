@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .parent>img {
+            width: 360px;
+            border: 2px solid grey;
+            margin-top: 52px;
+        }
+
+        .card {
+            width: 600px;
+            height: 320px;
+            border: none;
+            text-align: center;
+            border: 2px solid grey;
+        }
+
+        .card>h1 {
+            margin-top: 64px;
+            border: 2px solid grey;
+            padding: 22px;
+            text-align: start;
+        }
+
+        .card>button {
+            padding: 14px;
+            width: 200px;
+            color: white;
+        }
+
+        #buynow {
+            background-color: rgb(67, 195, 221);
+        }
+
+        #cart {
+            background-color: #f57224;
+        }
+
+        #buynow:hover {
+            background-color: rgb(51, 157, 178);
+            transition: 1s ease-in-out;
+            cursor: pointer;
+        }
+
+        #cart:hover {
+            background-color: #d86c2d;
+            transition: 1s ease-in-out;
+            cursor: pointer;
+        }
+
+        .product-detail {
+            text-align: center;
+            min-height: 40vh;
+            width: 90vw;
+            border: 2px solid grey;
+        }
+
+        .product-detail {
+            padding: 32px;
+        }
+
+        @media only screen and (max-width:980px) {
+            .card>button {
+                margin-top: 2px;
+                margin-left: 14px;
+                padding: 10px;
+                width: 100px;
+                color: white;
+            }
+
+            .parent>img {
+                width: 250px;
+                margin-top: 12px;
+            }
+
+            .card {
+                height: 260px;
+                width: 300px;
+                border: none;
+                text-align: center;
+                border: 2px solid grey;
+
+            }
+
+            .card>h1 {
+                font-size: 16px;
+            }
+
+            .card>h2 {
+                font-size: 12px;
+            }
+
+            .card>h1 {
+                margin: 0px;
+            }
+        }
+
+        @media only screen and (max-width:488px) {
+            .card>button {
+                margin-left: 14px;
+                padding: 3px;
+            }
+
+            .parent>img {
+                width: 200px;
+                margin-top: 12px;
+            }
+
+            .card {
+                height: 200px;
+            }
+
+            .card>h1 {
+                margin: 0px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <head>
+
+        <nav>
+            <ul>
+                <li><a href="#">Save more on app</a></li>
+                <li><a href="#">Sell on daraz</a></li>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign Up</a></li>
+                <li><a href="#">Change Language</a></li>
+            </ul>
+
+            <div class="abovebar">
+                <img id="logo" src="/images/download.png" alt="">
+                <input type="text" placeholder="Search in Daraz">
+                <img class="searchsvg" src="/svgs/search.svg" alt="">
+                <img class="cartsvg" src="/svgs/cart.svg" alt="">
+            </div>
+        </nav>
+
+        <div class="parent">
+            <img src="/images/9.avif" alt="">
+            <div class="card">
+                <h2>Lenovo HE05 Wireless Neckband Bluetooth 5.0 Headphone Wireless Headset With Heavy Bass ..
+                </h2>
+
+                <h1>Rs 899</h1>
+                <button id="buynow">Buy Now</button>
+                <button id="cart">Add to cart</button>
+            </div>
+        </div>
+
+    </head>
+
+
+    <div class="container">
+        <div class="product-detail">
+            <h3>Product details of Lenovo HE05 Wireless Neckband Bluetooth 5.0 Headphone Wireless Headset With Heavy
+                Bass Stereo Earphones High Quality Magnetic Attraction Intelligent Noise Reduction Cancelling Sports
+                Heads
+            </h3>
+            <p>
+            <div>
+                <div>- Equipped with 8mm drive to deliver stunning sound for an enjoyable listening experience</div>
+
+                <div>- Built-in large capacity battery for up to 12 hours working time and 7 days standby time. </div>
+
+                <div> - Works with Bluetooth 5.0 chips to ensure stable and fast connection. </div>
+                <div> - IPX5 waterproof rate can keep the rain and sweat far away </div>
+                <div> - Ergonomically designed earphones for long-time comfort.</div>
+                <div>- CVC noise-canceling microphone</div>
+                <div>- Magnetic design for easy store</div>
+            </div>
+
+            <div>
+                Lenovo HE05 Neckband Bluetooth
+                Description
+                Lenovo HE05 Neckband Bluetooth Headset.
+
+                Bluetooth 5.0 chip,
+
+                10m barrier-free connection,
+
+                Neck hanging: skin-friendly silicone appearance,
+
+                universal folding and deformation of metal lining;
+            </div>
+</body>
+
+</html>

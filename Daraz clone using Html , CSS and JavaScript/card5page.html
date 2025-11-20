@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .parent>img {
+            width: 360px;
+            border: 2px solid grey;
+            margin-top: 52px;
+        }
+
+        .card {
+            width: 600px;
+            height: 320px;
+            border: none;
+            text-align: center;
+            border: 2px solid grey;
+        }
+
+        .card>h1 {
+            margin-top: 64px;
+            border: 2px solid grey;
+            padding: 22px;
+            text-align: start;
+        }
+
+        .card>button {
+            margin-left: 44px;
+            padding: 14px;
+            width: 200px;
+            color: white;
+        }
+
+        #buynow {
+            background-color: rgb(67, 195, 221);
+        }
+
+        #cart {
+            background-color: #f57224;
+        }
+
+        #buynow:hover {
+            background-color: rgb(51, 157, 178);
+            transition: 1s ease-in-out;
+            cursor: pointer;
+        }
+
+        #cart:hover {
+            background-color: #d86c2d;
+            transition: 1s ease-in-out;
+            cursor: pointer;
+        }
+
+        .product-detail {
+            text-align: center;
+            min-height: 60vh;
+            width: 90vw;
+            border: 2px solid grey;
+        }
+        .product-detail{
+            padding: 32px;
+        }
+        @media only screen and (max-width:980px){
+            .card>button {
+            margin-top: 2px;
+            margin-left: 14px;
+            padding: 10px;
+            width: 100px;
+            color: white;
+        }
+        .parent > img{
+            width: 250px;
+            margin-top: 12px;
+        }
+        .card { 
+            height: 260px;
+            width: 300px;
+            border: none;
+            text-align: center;
+            border: 2px solid grey;
+            
+        }
+        .card > h1{
+            font-size: 16px;
+        }
+        .card > h2{
+            font-size: 12px;
+        }
+        .card > h1{
+            margin: 0px;
+        }
+        }
+        @media only screen and (max-width:488px){
+        .card > button {
+        margin-left: 14px;
+        padding: 3px;
+        }
+        .parent > img{
+            width: 200px;
+            margin-top: 12px;
+        }
+        .card{
+            height: 200px;
+        }
+        .card > h1{
+            margin: 0px;
+        }
+    }
+    </style>
+</head>
+
+<body>
+
+    <head>
+
+        <nav>
+            <ul>
+                <li><a href="#">Save more on app</a></li>
+                <li><a href="#">Sell on daraz</a></li>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign Up</a></li>
+                <li><a href="#">Change Language</a></li>
+            </ul>
+
+            <div class="abovebar">
+                <img id="logo" src="/images/download.png" alt="">
+                <input type="text" placeholder="Search in Daraz">
+                <img class="searchsvg" src="/svgs/search.svg" alt="">
+                <img class="cartsvg" src="/svgs/cart.svg" alt="">
+            </div>
+        </nav>
+
+        <div class="parent">
+            <img src="/images/5.avif" alt="">
+            <div class="card">
+                <h2>Wireless Headphones, P47 Bluetooth Foldable Headset with Microphone Support FM Radio
+                </h2>
+
+                <h1>Rs 848</h1>
+                <button id="buynow">Buy Now</button>
+                <button id="cart">Add to cart</button>
+            </div>
+        </div>
+
+    </head>
+
+
+    <div class="container">
+        <div class="product-detail">
+            <h3>Product details of Wireless Headphones, P47 Bluetooth Foldable Headset with Microphone Support FM Radio TF for PC TV Smart Phone</h3>
+            <p>
+                <div>High-quality:Bluetooth high-speed connected, answering incoming calls, handsfree talking, superior compatibility, high fidelity stereo surround sound
+                </div>
+                <div>
+                Adjustable headband:Makes it easy to take on the vacation or business trip or to store in your desk drawer for use at work
+               
+                </div>
+               <div> Foldable portable design:The headphones offer not only sleek style with a slim profile but also an adjustable contoured headband, it allows you to get a great position on your head </div>
+
+              <div>Easy to controls your headphones:Can freely control the switch of previous song and next song, pausing song, answering calls, ending calls, refusing the incoming call, dialing the last number, volume control </div>
+
+              <div>Works with or without Bluetooth capability:Not only wireless, also can be used as wired headphone ( provides a simple 3.5mm wired connection to a variety of devices ), phone communication, music and phone controls ensure ease of use</div>
+
+              <div> Support TF card and FM radio  </div>
+
+
+
+
+</body>
+
+</html>
